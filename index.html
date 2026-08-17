@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanket Khedkar — Full-Stack & Backend Engineer</title>
+<meta name="description" content="Sanket Khedkar is a Full-Stack & Backend Engineer building real-time systems, scalable APIs, and production-ready web apps. See proof-of-work case studies including CodeHive and Error Explainer API.">
+<meta name="author" content="Sanket Khedkar">
+<meta name="robots" content="index, follow">
+
+<!-- IMPORTANT: replace https://sanketkhedkar.dev with your real deployed URL once live -->
+<link rel="canonical" href="https://sanketkhedkar.dev/">
+
+<!-- Open Graph / LinkedIn / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanket Khedkar — Full-Stack & Backend Engineer">
+<meta property="og:description" content="Real-time systems, scalable APIs, and production-ready web apps. Proof-of-work case studies inside.">
+<meta property="og:url" content="https://sanketkhedkar.dev/">
+<meta property="og:image" content="https://sanketkhedkar.dev/og-image.png">
+<meta property="og:site_name" content="Sanket Khedkar">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sanket Khedkar — Full-Stack & Backend Engineer">
+<meta name="twitter:description" content="Real-time systems, scalable APIs, and production-ready web apps. Proof-of-work case studies inside.">
+<meta name="twitter:image" content="https://sanketkhedkar.dev/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Structured data: helps Google understand this page is a person/professional profile -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sanket Khedkar",
+  "jobTitle": "Full-Stack & Backend Engineer",
+  "url": "https://sanketkhedkar.dev/",
+  "sameAs": [
+    "https://github.com/the-sanket-khedkar",
+    "https://www.linkedin.com/in/sanket-khedkar-92b07227b/"
+  ],
+  "knowsAbout": ["JavaScript", "Go", "Python", "C++", "SQL", "Node.js", "React", "Next.js", "WebSockets", "REST APIs", "MySQL", "FastAPI", "pandas", "scikit-learn"]
+}
+</script>
+<style>
+  :root{
+    --bg:#0F1419;
+    --bg-raised:#161C24;
+    --bg-card:#131922;
+    --teal:#4FD1C5;
+    --amber:#F2A65A;
+    --green:#7FE0A0;
+    --text:#E8EBEE;
+    --text-dim:#8B95A1;
+    --text-faint:#5C6672;
+    --border:#232B36;
+    --display:'Sora', sans-serif;
+    --body:'IBM Plex Sans', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--body);
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  a{color:inherit;}
+  ::selection{background:var(--teal); color:var(--bg);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-offset:3px;}
+
+  .wrap{max-width:900px; margin:0 auto; padding:0 28px;}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    backdrop-filter:blur(10px);
+    background:rgba(15,20,25,0.82);
+    border-bottom:1px solid var(--border);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    max-width:900px; margin:0 auto; padding:16px 28px;
+  }
+  .logo{font-family:var(--mono); font-weight:600; font-size:14.5px; color:var(--text);}
+  .logo .dot{color:var(--teal);}
+  .navlinks{display:flex; gap:26px; list-style:none; font-size:13.5px;}
+  .navlinks a{color:var(--text-dim); text-decoration:none; transition:color .15s ease;}
+  .navlinks a:hover{color:var(--teal);}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:76px 0 60px; border-bottom:1px solid var(--border);}
+  .eyebrow{
+    font-family:var(--mono); font-size:12.5px; color:var(--teal);
+    letter-spacing:0.06em; text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:8px; margin-bottom:20px;
+  }
+  .eyebrow::before{content:'';width:6px; height:6px; background:var(--teal); border-radius:1px;}
+
+  h1.name{
+    font-family:var(--display); font-weight:800;
+    font-size:clamp(32px,5.5vw,50px);
+    letter-spacing:-0.02em;
+    margin-bottom:8px;
+  }
+  .role{
+    font-family:var(--mono); font-size:16px; color:var(--text-dim);
+    margin-bottom:26px;
+  }
+  .value-prop{
+    font-size:17px; color:var(--text);
+    max-width:56ch;
+    margin-bottom:36px;
+  }
+  .value-prop b{color:var(--teal); font-weight:600;}
+
+  .cta-row{display:flex; gap:12px; flex-wrap:wrap;}
+  .btn{
+    font-family:var(--mono); font-size:13.5px; font-weight:500;
+    padding:11px 20px; border-radius:6px;
+    text-decoration:none; display:inline-flex; align-items:center; gap:8px;
+    transition:transform .15s ease, border-color .15s ease, background .15s ease;
+    border:1px solid transparent;
+  }
+  .btn-primary{background:var(--teal); color:#08211E;}
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 8px 24px -8px rgba(79,209,197,0.5);}
+  .btn-ghost{border-color:var(--border); color:var(--text);}
+  .btn-ghost:hover{border-color:var(--teal); color:var(--teal); transform:translateY(-2px);}
+
+  /* ---------- SECTION HEADS ---------- */
+  section{padding:60px 0; border-bottom:1px solid var(--border);}
+  section:last-of-type{border-bottom:none;}
+  .section-head{margin-bottom:32px;}
+  .section-tag{
+    font-family:var(--mono); font-size:12px; color:var(--text-faint);
+    text-transform:uppercase; letter-spacing:0.08em; margin-bottom:6px; display:block;
+  }
+  h2.section-title{
+    font-family:var(--display); font-weight:700;
+    font-size:clamp(22px,3vw,27px);
+  }
+
+  /* ---------- STACK ---------- */
+  .stack-groups{display:grid; grid-template-columns:1fr 1fr; gap:28px 40px;}
+  .stack-group-label{
+    font-family:var(--mono); font-size:12px; color:var(--text-faint);
+    text-transform:uppercase; letter-spacing:0.05em; margin-bottom:12px;
+  }
+  .chip-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .chip{
+    font-family:var(--mono); font-size:12.5px;
+    padding:7px 12px; border-radius:5px;
+    border:1px solid var(--border);
+    background:var(--bg-raised); color:var(--text);
+  }
+
+  /* ---------- PROJECTS (RFC/postmortem style) ---------- */
+  .project-card{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    border-radius:10px;
+    margin-bottom:28px;
+    overflow:hidden;
+  }
+  .project-header{
+    padding:22px 26px 18px;
+    border-bottom:1px solid var(--border);
+  }
+  .project-meta{
+    display:flex; align-items:center; gap:10px; margin-bottom:10px;
+  }
+  .status-pill{
+    font-family:var(--mono); font-size:11px; font-weight:600;
+    padding:3px 10px; border-radius:20px;
+    text-transform:uppercase; letter-spacing:0.04em;
+  }
+  .status-pill.resolved{background:rgba(127,224,160,0.12); color:var(--green); border:1px solid rgba(127,224,160,0.3);}
+  .status-pill.merged{background:rgba(79,209,197,0.12); color:var(--teal); border:1px solid rgba(79,209,197,0.3);}
+  .status-pill.hackathon{background:rgba(242,166,90,0.12); color:var(--amber); border:1px solid rgba(242,166,90,0.3);}
+
+  /* ---------- EXPERIENCE ---------- */
+  .log-entry{
+    display:grid;
+    grid-template-columns:130px 1fr;
+    gap:20px;
+    padding:20px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .log-entry:last-child{border-bottom:none;}
+  .log-time{
+    font-family:var(--mono); font-size:12.5px; color:var(--text-faint);
+    padding-top:2px;
+  }
+  .log-role-row{display:flex; align-items:center; gap:10px; margin-bottom:4px; flex-wrap:wrap;}
+  .log-role{font-family:var(--display); font-weight:700; font-size:17px;}
+  .log-org{color:var(--teal); font-size:13.5px; font-family:var(--mono); margin-bottom:10px;}
+  .log-detail{color:var(--text-dim); font-size:14.5px; max-width:64ch;}
+  .log-detail li{margin-bottom:4px; margin-left:18px;}
+  .project-id{font-family:var(--mono); font-size:11.5px; color:var(--text-faint);}
+  .project-header h3{
+    font-family:var(--display); font-weight:700; font-size:21px; margin-bottom:6px;
+  }
+  .project-tagline{color:var(--text-dim); font-size:14px;}
+
+  .star-block{
+    padding:18px 26px;
+    border-left:3px solid transparent;
+    border-bottom:1px solid var(--border);
+  }
+  .star-block:last-of-type{border-bottom:none;}
+  .star-block.challenge{border-left-color:var(--amber);}
+  .star-block.solution{border-left-color:var(--teal);}
+  .star-label{
+    font-family:var(--mono); font-size:11px; font-weight:600;
+    text-transform:uppercase; letter-spacing:0.06em;
+    margin-bottom:8px;
+  }
+  .star-block.challenge .star-label{color:var(--amber);}
+  .star-block.solution .star-label{color:var(--teal);}
+  .star-block p{font-size:14.5px; color:var(--text); max-width:66ch;}
+
+  .project-footer{
+    padding:18px 26px 22px;
+  }
+  .tech-row{display:flex; flex-wrap:wrap; gap:7px; margin-bottom:16px;}
+  .tech-row span{
+    font-family:var(--mono); font-size:11.5px; color:var(--text-dim);
+    background:var(--bg-raised); border:1px solid var(--border);
+    padding:4px 9px; border-radius:4px;
+  }
+  .project-links{display:flex; gap:18px; flex-wrap:wrap;}
+  .project-links a{
+    font-family:var(--mono); font-size:12.5px; color:var(--teal);
+    text-decoration:none; border-bottom:1px solid transparent;
+  }
+  .project-links a:hover{border-color:var(--teal);}
+
+  /* ---------- PHILOSOPHY ---------- */
+  .tenets{display:flex; flex-direction:column; gap:22px;}
+  .tenet{display:grid; grid-template-columns:40px 1fr; gap:18px;}
+  .tenet-num{
+    font-family:var(--mono); font-size:13px; color:var(--teal);
+    padding-top:2px;
+  }
+  .tenet h4{
+    font-family:var(--display); font-weight:600; font-size:16.5px; margin-bottom:6px;
+  }
+  .tenet p{color:var(--text-dim); font-size:14.5px; max-width:64ch;}
+
+  /* ---------- CONTACT / FOOTER ---------- */
+  .contact-panel{
+    background:var(--bg-raised);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:38px 32px;
+    text-align:center;
+  }
+  .contact-panel .prompt{
+    font-family:var(--mono); font-size:12.5px; color:var(--teal); margin-bottom:12px;
+  }
+  .contact-panel h2{
+    font-family:var(--display); font-weight:700;
+    font-size:clamp(21px,3.5vw,28px);
+    margin-bottom:22px;
+  }
+  .contact-links{display:flex; justify-content:center; gap:12px; flex-wrap:wrap;}
+
+  footer{
+    padding:30px 0 50px;
+    text-align:center;
+    font-family:var(--mono); font-size:11.5px; color:var(--text-faint);
+  }
+
+  @media (max-width:640px){
+    .stack-groups{grid-template-columns:1fr;}
+    .tenet{grid-template-columns:28px 1fr;}
+    .log-entry{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">sanket<span class="dot">.</span>khedkar</div>
+    <ul class="navlinks">
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Actively looking — open to full-time & contract roles</div>
+    <h1 class="name">Sanket Khedkar</h1>
+    <div class="role">Full-Stack &amp; Backend Engineer</div>
+    <p class="value-prop">I build <b>real-time systems</b>, <b>scalable APIs</b>, and production-ready web applications. I thrive in high-ownership environments with fast iteration cycles.</p>
+    <div class="cta-row">
+      <a href="#work" class="btn btn-primary">View Projects →</a>
+      <a href="resume.pdf" class="btn btn-ghost">Download Resume</a>
+      <a href="https://github.com/the-sanket-khedkar" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="section-head">
+      <span class="section-tag">Stack</span>
+      <h2 class="section-title">Technical Stack</h2>
+    </div>
+    <div class="stack-groups">
+      <div class="stack-group">
+        <div class="stack-group-label">Languages</div>
+        <div class="chip-row">
+          <span class="chip">JavaScript</span>
+          <span class="chip">Go</span>
+          <span class="chip">Python</span>
+          <span class="chip">C++</span>
+          <span class="chip">SQL</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="stack-group-label">Frontend</div>
+        <div class="chip-row">
+          <span class="chip">React</span>
+          <span class="chip">Next.js</span>
+          <span class="chip">Tailwind CSS</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="stack-group-label">Backend &amp; Infra</div>
+        <div class="chip-row">
+          <span class="chip">Node.js</span>
+          <span class="chip">Express.js</span>
+          <span class="chip">FastAPI</span>
+          <span class="chip">WebSockets (Socket.io)</span>
+          <span class="chip">REST APIs</span>
+          <span class="chip">Vercel</span>
+          <span class="chip">Railway</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="stack-group-label">Databases</div>
+        <div class="chip-row">
+          <span class="chip">MySQL</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="stack-group-label">Data &amp; ML</div>
+        <div class="chip-row">
+          <span class="chip">pandas</span>
+          <span class="chip">NumPy</span>
+          <span class="chip">scikit-learn</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="stack-group-label">Testing &amp; Tooling</div>
+        <div class="chip-row">
+          <span class="chip">pytest</span>
+          <span class="chip">httptest</span>
+          <span class="chip">Postman</span>
+          <span class="chip">Git</span>
+          <span class="chip">CI/CD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head">
+      <span class="section-tag">Track Record</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="log-entry">
+      <div class="log-time">May 2026 – Aug 2026</div>
+      <div>
+        <div class="log-role-row">
+          <span class="log-role">Junior Backend Engineer</span>
+          <span class="status-pill resolved">Completed</span>
+        </div>
+        <div class="log-org">OmniMarketX (OMX) · Remote</div>
+        <div class="log-detail">
+          Built and maintained test infrastructure and CI/CD pipelines for a social prediction market platform.
+          <ul style="margin-top:8px;">
+            <li>Wrote end-to-end test suites across all backend modules using pytest (Python) and Go's <code>httptest</code>, covering edge cases, payload validation, and error handling.</li>
+            <li>Integrated test suites into a Makefile workflow (<code>make test</code>) for consistent one-command execution across the codebase.</li>
+            <li>Built a CI/CD pipeline triggered on GitHub pull requests, automating test runs and enforcing passing tests before merge.</li>
+            <li>Implemented WebSocket event listeners for market resolution events, updating client state in real time as outcomes were finalized.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <span class="section-tag">Proof of Work</span>
+      <h2 class="section-title">Featured Projects</h2>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-meta">
+          <span class="status-pill resolved">Resolved</span>
+          <span class="project-id">PROJECT-01 · CodeHive</span>
+        </div>
+        <h3>CodeHive</h3>
+        <p class="project-tagline">Real-Time Collaborative Coding &amp; DSA Duel Platform.</p>
+      </div>
+
+      <div class="star-block challenge">
+        <div class="star-label">The Challenge</div>
+        <p>When multiple users edited code in shared rooms simultaneously, rapid incoming WebSocket events caused race conditions — simultaneous keystrokes from different clients arrived out of order and corrupted shared state.</p>
+      </div>
+
+      <div class="star-block solution">
+        <div class="star-label">The Engineering Solution</div>
+        <p>Designed a session-based room architecture where each coding session maintains fully isolated server-side state, preventing data leakage across concurrent users. Diagnosed the race condition to the Socket.io broadcast layer and resolved it by serializing server-side event dispatch, eliminating conflicts across 3+ concurrent user sessions. Deployed across Vercel and Railway with environment-scoped configuration, keeping local and production environments cleanly separated without code changes.</p>
+      </div>
+
+      <div class="project-footer">
+        <div class="tech-row">
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>Socket.io</span><span>Express</span><span>MySQL</span>
+        </div>
+        <div class="project-links">
+          <a href="https://code-hive-23hg.vercel.app/">Live Demo →</a>
+          <a href="https://github.com/the-sanket-khedkar/Codehive-public">GitHub Repo →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-meta">
+          <span class="status-pill merged">Merged</span>
+          <span class="project-id">PROJECT-02 · Error Explainer API</span>
+        </div>
+        <h3>Error Explainer API</h3>
+        <p class="project-tagline">Microservice for Automated Diagnostic Logging.</p>
+      </div>
+
+      <div class="star-block challenge">
+        <div class="star-label">The Challenge</div>
+        <p>Raw, unstructured server stack traces slow down debugging and developer velocity.</p>
+      </div>
+
+      <div class="star-block solution">
+        <div class="star-label">The Engineering Solution</div>
+        <p>Built a REST API that accepts raw error strings and returns structured JSON explanations — error type, root cause, and fix suggestion — consistently formatted across 6 error categories. Instrumented a MySQL request log capturing category, timestamp, and input hash per request, enabling frequency analysis to prioritize which error types to expand coverage for. Wrote Postman test suites covering malformed input, empty payloads, and unsupported formats to validate reliability before shipping.</p>
+      </div>
+
+      <div class="project-footer">
+        <div class="tech-row">
+          <span>Node.js</span><span>Express</span><span>MySQL</span><span>Postman</span><span>REST APIs</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/the-sanket-khedkar/error-explainer">GitHub Repo →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-meta">
+          <span class="status-pill hackathon">Hackathon Build</span>
+          <span class="project-id">PROJECT-03 · IPL Player Selection System</span>
+        </div>
+        <h3>IPL Player Selection System</h3>
+        <p class="project-tagline">Constraint-Based Squad Selection — built at the Rajasthan Royals Hackathon.</p>
+      </div>
+
+      <div class="star-block challenge">
+        <div class="star-label">The Challenge</div>
+        <p>Selecting an optimal playing XI from a real IPL franchise dataset means balancing batting and bowling performance against a hard budget cap — a manual process that doesn't scale and is hard to keep objective.</p>
+      </div>
+
+      <div class="star-block solution">
+        <div class="star-label">The Engineering Solution</div>
+        <p>Built a constraint-based selection pipeline over the franchise dataset — normalized player stats across batting and bowling roles, applied weighted scoring, and produced an optimal XI within a hard budget cap. Separated ingestion, feature engineering, scoring, and output into discrete pipeline stages with JSON-configurable constraints, so role weights and budget could be adjusted without touching core logic.</p>
+      </div>
+
+      <div class="project-footer">
+        <div class="tech-row">
+          <span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/the-sanket-khedkar/rr-hackathon-project">GitHub Repo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="philosophy">
+    <div class="section-head">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Engineering Philosophy</h2>
+    </div>
+    <div class="tenets">
+      <div class="tenet">
+        <div class="tenet-num">01</div>
+        <div>
+          <h4>High Ownership</h4>
+          <p>I prefer taking full ownership of features end-to-end — from API architecture to production deployment.</p>
+        </div>
+      </div>
+      <div class="tenet">
+        <div class="tenet-num">02</div>
+        <div>
+          <h4>Proof of Work</h4>
+          <p>I follow a "learn as you build" philosophy, focusing on shipping real features over theoretical studying.</p>
+        </div>
+      </div>
+      <div class="tenet">
+        <div class="tenet-num">03</div>
+        <div>
+          <h4>Engineering Rigor</h4>
+          <p>I value clean, maintainable code, strict environment separation, and robust data isolation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-panel">
+      <div class="prompt">$ get-in-touch --sanket</div>
+      <h2>Building something worth shipping? Let's talk.</h2>
+      <div class="contact-links">
+        <a href="https://github.com/the-sanket-khedkar" class="btn btn-primary" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sanket-khedkar-92b07227b/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:sanketkhedkar095@gmail.com" class="btn btn-ghost">Email</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  Sanket Khedkar · Full-Stack &amp; Backend Engineer · 2026
+</footer>
+
+</body>
+</html>
