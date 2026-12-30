@@ -8,7 +8,6 @@
 <meta name="author" content="Sanket Khedkar">
 <meta name="robots" content="index, follow">
 
-<!-- IMPORTANT: replace https://sanketkhedkar.dev with your real deployed URL once live -->
 <link rel="canonical" href="https://the-sanket-khedkar.github.io/Portfolio/">
 
 <!-- Open Graph / LinkedIn / Facebook -->
@@ -40,7 +39,7 @@
     "https://github.com/the-sanket-khedkar",
     "https://www.linkedin.com/in/sanket-khedkar-92b07227b/"
   ],
-  "knowsAbout": ["JavaScript", "Go", "Python", "C++", "SQL", "Node.js", "React", "Next.js", "WebSockets", "REST APIs", "MySQL", "FastAPI", "pandas", "scikit-learn"]
+  "knowsAbout": ["JavaScript", "Go", "Python", "SQL", "Node.js", "React", "Next.js", "WebSockets", "REST APIs", "MySQL", "PostgreSQL", "Firebase", "FastAPI", "Django", "Docker", "pandas", "scikit-learn"]
 }
 </script>
 <style>
@@ -180,6 +179,7 @@
   }
   .status-pill.resolved{background:rgba(127,224,160,0.12); color:var(--green); border:1px solid rgba(127,224,160,0.3);}
   .status-pill.merged{background:rgba(79,209,197,0.12); color:var(--teal); border:1px solid rgba(79,209,197,0.3);}
+  .status-pill.design{background:rgba(139,149,161,0.12); color:var(--text-dim); border:1px solid rgba(139,149,161,0.3);}
   .status-pill.hackathon{background:rgba(242,166,90,0.12); color:var(--amber); border:1px solid rgba(242,166,90,0.3);}
 
   /* ---------- EXPERIENCE ---------- */
@@ -214,6 +214,8 @@
   .star-block:last-of-type{border-bottom:none;}
   .star-block.challenge{border-left-color:var(--amber);}
   .star-block.solution{border-left-color:var(--teal);}
+  .star-block.result{border-left-color:var(--green);}
+  .star-block.status{border-left-color:var(--amber);}
   .star-label{
     font-family:var(--mono); font-size:11px; font-weight:600;
     text-transform:uppercase; letter-spacing:0.06em;
@@ -221,6 +223,8 @@
   }
   .star-block.challenge .star-label{color:var(--amber);}
   .star-block.solution .star-label{color:var(--teal);}
+  .star-block.result .star-label{color:var(--green);}
+  .star-block.status .star-label{color:var(--amber);}
   .star-block p{font-size:14.5px; color:var(--text); max-width:66ch;}
 
   .project-footer{
@@ -303,7 +307,7 @@
 <div class="wrap">
 
   <section class="hero">
-    <div class="eyebrow">Actively looking — open to full-time & contract roles</div>
+    <div class="eyebrow">Actively looking — open to full-time, internship &amp; contract roles</div>
     <h1 class="name">Sanket Khedkar</h1>
     <div class="role">Full-Stack &amp; Backend Engineer</div>
     <p class="value-prop">I build <b>real-time systems</b>, <b>scalable APIs</b>, and production-ready web applications. I thrive in high-ownership environments with fast iteration cycles.</p>
@@ -326,7 +330,6 @@
           <span class="chip">JavaScript</span>
           <span class="chip">Go</span>
           <span class="chip">Python</span>
-          <span class="chip">C++</span>
           <span class="chip">SQL</span>
         </div>
       </div>
@@ -344,16 +347,20 @@
           <span class="chip">Node.js</span>
           <span class="chip">Express.js</span>
           <span class="chip">FastAPI</span>
+          <span class="chip">Django</span>
           <span class="chip">WebSockets (Socket.io)</span>
           <span class="chip">REST APIs</span>
           <span class="chip">Vercel</span>
           <span class="chip">Railway</span>
+          <span class="chip">Docker (Compose)</span>
         </div>
       </div>
       <div class="stack-group">
         <div class="stack-group-label">Databases</div>
         <div class="chip-row">
+          <span class="chip">Firebase</span>
           <span class="chip">MySQL</span>
+          <span class="chip">PostgreSQL</span>
         </div>
       </div>
       <div class="stack-group">
@@ -362,6 +369,7 @@
           <span class="chip">pandas</span>
           <span class="chip">NumPy</span>
           <span class="chip">scikit-learn</span>
+          <span class="chip">Gemini API</span>
         </div>
       </div>
       <div class="stack-group">
@@ -397,6 +405,7 @@
             <li>Integrated test suites into a Makefile workflow (<code>make test</code>) for consistent one-command execution across the codebase.</li>
             <li>Built a CI/CD pipeline triggered on GitHub pull requests, automating test runs and enforcing passing tests before merge.</li>
             <li>Implemented WebSocket event listeners for market resolution events, updating client state in real time as outcomes were finalized.</li>
+            <li>Used Docker Compose to run the app and database together for local development and testing.</li>
           </ul>
         </div>
       </div>
@@ -429,9 +438,19 @@
         <p>Designed a session-based room architecture where each coding session maintains fully isolated server-side state, preventing data leakage across concurrent users. Diagnosed the race condition to the Socket.io broadcast layer and resolved it by serializing server-side event dispatch, eliminating conflicts across 3+ concurrent user sessions. Deployed across Vercel and Railway with environment-scoped configuration, keeping local and production environments cleanly separated without code changes.</p>
       </div>
 
+      <div class="star-block result">
+        <div class="star-label">The Result</div>
+        <p>Built CodeHive Tourna, a 1v1 duel tournament system, from scratch in 2 weeks and launched it on Unstop, drawing 40 registrations from cold with no existing audience. Ran a second tournament over a weekend with 6 participants.</p>
+      </div>
+
+      <div class="star-block solution">
+        <div class="star-label">Latest Addition</div>
+        <p>Built and deployed an AI opponent for 1v1 duels, powered by the Gemini API: one bot at a fixed difficulty, live in the app.</p>
+      </div>
+
       <div class="project-footer">
         <div class="tech-row">
-          <span>React</span><span>Next.js</span><span>Node.js</span><span>Socket.io</span><span>Express</span><span>MySQL</span>
+          <span>React</span><span>Node.js</span><span>Express</span><span>Socket.io</span><span>Firebase</span>
         </div>
         <div class="project-links">
           <a href="https://code-hive-23hg.vercel.app/">Live Demo →</a>
@@ -496,6 +515,40 @@
         </div>
         <div class="project-links">
           <a href="https://github.com/the-sanket-khedkar/rr-hackathon-project">GitHub Repo →</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-meta">
+          <span class="status-pill design">Design Only</span>
+          <span class="project-id">PROJECT-04 · Webhook Ingestion</span>
+        </div>
+        <h3>Webhook Ingestion System</h3>
+        <p class="project-tagline">System design for a webhook pipeline sized at 1 TB/day.</p>
+      </div>
+
+      <div class="star-block challenge">
+        <div class="star-label">The Challenge</div>
+        <p>Webhook providers retry, send duplicates and deliver events out of order, yet each business effect must apply only once, and the system has to keep accepting events during a database outage. The planning target is 1 TB/day: about 250 million events a day, roughly 2,900 events/s on average and 14,500 events/s at a 5x peak, assuming 4 KB payloads.</p>
+      </div>
+
+      <div class="star-block solution">
+        <div class="star-label">The Engineering Solution</div>
+        <p>Wrote a frozen prototype design for AWS. An ingestion service verifies signatures against the exact raw request bytes and returns 202 only after Kafka (MSK) has durably accepted the event. PostgreSQL inbox and outbox tables handle deduplication and transactional effects, governed by an explicit state-transition table, per-aggregate lock ordering and epoch fencing for resharding. An S3 archive supports replay. The document also includes a capacity model for Kafka, PostgreSQL and storage, a plan of 48 failure-injection scenarios, and a benchmark rollout plan.</p>
+      </div>
+
+      <div class="star-block status">
+        <div class="star-label">Status</div>
+        <p>Design and review artifacts only. There is no implementation and no benchmark yet, so 1 TB/day is a planning target, not a measured result. The design was developed with AI assistance, and the full session history is included in the repo.</p>
+      </div>
+
+      <div class="project-footer">
+        <div class="tech-row">
+          <span>System Design</span><span>Kafka (MSK)</span><span>PostgreSQL</span><span>S3</span><span>AWS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/the-sanket-khedkar/webhook_ingestion">Design Doc →</a>
         </div>
       </div>
     </div>
